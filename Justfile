@@ -1,7 +1,7 @@
 set dotenv-load := true
 
-db-path := env_var_or_default("DB_PATH", "data/items.db")
-sqlite := env_var_or_default("SQLITE", "sqlite3")
+db-path := env("DB_PATH", "data/items.db")
+sqlite := env("SQLITE", "sqlite3")
 
 default:
     @just --list
@@ -10,9 +10,9 @@ db-init:
     #!/usr/bin/env bash
     set -euo pipefail
     mkdir -p data
-    {{sqlite}} {{db-path}} < db/schema.sql
-    {{sqlite}} {{db-path}} < db/seed.sql
-    echo "database ready at {{db-path}}"
+    {{ sqlite }} {{ db-path }} < db/schema.sql
+    {{ sqlite }} {{ db-path }} < db/seed.sql
+    echo "database ready at {{ db-path }}"
 
 sqlc:
     go run github.com/sqlc-dev/sqlc/cmd/sqlc@latest generate
@@ -46,4 +46,4 @@ validate:
 
 clean:
     rm -rf bin/
-    rm -f {{db-path}}
+    rm -f {{ db-path }}
