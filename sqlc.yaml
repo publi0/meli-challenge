@@ -1,0 +1,16 @@
+version: "2"
+sql:
+  - engine: "sqlite"
+    schema: "db/schema.sql"
+    queries: "db/query.sql"
+    gen:
+      go:
+        package: "repository"
+        out: "internal/repository"
+        sql_package: "database/sql"
+        overrides:
+          - column: "items.specs"
+            go_type:
+              import: "github.com/publio/meli-desafio/internal/model"
+              package: "model"
+              type: "Specs"

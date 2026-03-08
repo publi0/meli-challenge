@@ -1,0 +1,37 @@
+# Git
+.git
+.gitignore
+
+# IDE
+.idea
+.vscode
+
+# Scripts
+scripts/
+
+# Documentation
+README.md
+
+# Docker
+Dockerfile
+docker-compose.yml
+
+# Build tools
+Makefile
+Justfile
+
+# Test
+*_test.go
+
+# Go
+vendor/
+go.mod
+go.sum
+
+# Binaries
+bin/
+meli-desafio
+
+# Database
+data/
+*.db

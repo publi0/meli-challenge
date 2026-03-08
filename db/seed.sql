@@ -1,0 +1,5 @@
+INSERT OR IGNORE INTO items (id, name, price, category, image, url, description, rating, specs)
+VALUES
+  ('phone-1', 'Acme X1', 699, 'smartphone', 'https://cdn.acme.example/images/phone-x1.png', 'https://acme.example/products/phone-x1', 'Entry level 5G smartphone', 4.4, '{"size":"6.1 in","weight":"0.174 kg","color":"Black","model":"X1","manufacturing_year":"2025","brand":"Acme","memory":"8GB","storage":"128GB","operating_system":"Android 15"}'),
+  ('phone-2', 'Acme X2', 999, 'smartphone', 'https://cdn.acme.example/images/phone-x2.png', 'https://acme.example/products/phone-x2', 'Flagship smartphone', 4.7, '{"size":"6.7 in","weight":"0.196 kg","color":"Blue","model":"X2","manufacturing_year":"2026","brand":"Acme","memory":"12GB","storage":"256GB","operating_system":"Android 16"}'),
+  ('speaker-1', 'Boom Mini', 149, 'speaker', 'https://cdn.acme.example/images/boom-mini.png', 'https://acme.example/products/boom-mini', 'Portable bluetooth speaker', 4.2, '{"size":"14 cm","weight":"0.48 kg","color":"Gray"}');
